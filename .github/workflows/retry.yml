@@ -1,0 +1,2 @@
+      - name: Start A1 Flex retry
+        run: python -u oci_a1_retry.py
